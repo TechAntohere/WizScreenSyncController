@@ -98,7 +98,7 @@ Sent as compact JSON to `<device ip>:38899`. No handshake, no registration, no i
 | 8-11 | Unknown, held at 0. Could be timing or fade, since `elm` also drives animated modes |
 | 12 | Width, how many physical segments this step covers |
 
-Everything marked unknown sits at 0 and the strip works fine, so none of them are needed for static color. I just don't know what they do.
+Everything marked unknown sits at 0 and the strip works fine, so none of them are needed for static color.
 
 ### Scene slots
 
